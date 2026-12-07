@@ -1,0 +1,22 @@
+# PyTorch (CUDA 12.6) 는 먼저 별도로 설치:
+#   uv pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu126
+numpy<2.3
+scipy
+soundfile
+sounddevice
+python-dotenv
+pydantic>=2
+
+# 화자 임베딩 / VAD
+speechbrain>=1.0
+silero-vad>=5.1
+
+# 음성 인식
+faster-whisper>=1.1
+
+# LLM 회의록
+anthropic>=0.70
+
+# UI / 내보내기
+gradio>=5
+python-docx
